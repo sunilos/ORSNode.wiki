@@ -12,11 +12,23 @@ Project file [package.json](https://github.com/sunilos/ORSNode/blob/master/packa
 
 Installed project dependencies using following command:
 
-`>nmp install`
+`>npm install`
 
-It will install required _npm modules_ into `\node_modules` folder 
+**Start Application**
+
+Start your application using following command 
+
+`>node ORSApp`
+
+It will starts application at  'http://localhost:8080'. You try this url at your browser.
 
 # Project folder structure 
+1. `\bean: `contains bean classes that carry data across views, controllers and services. Beans are representing database model
+1. '\services:'  contains services classes which contains methods for business operations and communicate with database.
+1. '\controller' contains classes which contains REST API.
+1. '\utility' contains utility classes for application.
+1. '\public' contains html, js, images and css files, directly accessible form browser. It contains Angular JS files.
+1. 'node_module' contains dependency modules.
 
 
 
