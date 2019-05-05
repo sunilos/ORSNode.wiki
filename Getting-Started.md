@@ -1,14 +1,20 @@
 # Setup project 
-1) Close repository using 
+
+**Close repository using **
+
 `>git clone https://github.com/sunilos/ORSNode.git`
 
 It will checkout all files into ORSNode folder in your work space  
 
-2) Install dependencies 
-Project file [package.json](https://github.com/sunilos/ORSNode/blob/master/package.json) contains project dependencies. Installed project dependencies using following command:
+**Install dependencies** 
+
+Project file [package.json](https://github.com/sunilos/ORSNode/blob/master/package.json) contains project dependencies. 
+
+Installed project dependencies using following command:
+
 `>nmp install`
 
-It will install required _npm modules_ into \node_modules folder 
+It will install required _npm modules_ into `\node_modules` folder 
 
 # Project folder structure 
 
