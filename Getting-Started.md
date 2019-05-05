@@ -32,10 +32,10 @@ It will starts application at  'http://localhost:8080'. You try this url at your
 
 Root folder of application contains following files:
 
-1. system.js contains configurable parameters of application like database credentials, email server credentials etc.
-1. appRouter.js file contains url mapping accessed to only logged in users
-1. authRouter.js file contains url mapping accessed without login like sign-in, sign-up, forgot password, user registration etc.
-1. package.json contains dependent modules 
+1. `system.js` contains configurable parameters of application like database credentials, email server credentials etc.
+1. `appRouter.js` file contains url mapping accessed to only logged in users
+1. `authRouter.js` file contains url mapping accessed without login like sign-in, sign-up, forgot password, user registration etc.
+1. `package.json` contains dependent modules 
 
 
  
